@@ -1,0 +1,8 @@
+*.djvu
+*.pdf
+*.tiff
+*.tif
+samples/
+out/
+__pycache__/
+.venv/
